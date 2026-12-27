@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { sections, type SectionId } from "./sections";
 
 function useActiveSection() {
@@ -58,12 +58,34 @@ function useActiveSection() {
 
 export default function Header() {
   const active = useActiveSection();
+  const navRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const nav = navRef.current;
+    const link = nav?.querySelector<HTMLAnchorElement>(
+      'a[aria-current="location"]',
+    );
+    if (!nav || !link) return;
+
+    // Only move the navigation strip, leaving vertical page scrolling alone.
+    const reveal = () => {
+      const left = link.offsetLeft - nav.scrollLeft;
+      if (left < 0 || left + link.offsetWidth > nav.clientWidth) {
+        nav.scrollLeft =
+          link.offsetLeft - (nav.clientWidth - link.offsetWidth) / 2;
+      }
+    };
+    const observer = new ResizeObserver(reveal);
+    observer.observe(nav);
+    return () => observer.disconnect();
+  }, [active]);
+
   return (
     <header>
       <a className="brand" href="#">
         Melody Wu
       </a>
-      <nav aria-label="Main navigation">
+      <nav ref={navRef} aria-label="Main navigation">
         {sections.map(({ id, label }) => (
           <a
             key={id}

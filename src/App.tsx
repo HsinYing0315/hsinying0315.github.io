@@ -6,9 +6,9 @@ function Hero() {
     <div className="hero">
       <p className="hello">Hsin-Ying Wu / Melody</p>
       <h1>
-        Building useful systems.
+        Building <span>useful systems.</span>
         <br />
-        Exploring human–AI interaction.
+        Exploring <span>human–AI interaction.</span>
       </h1>
       <p className="lead">
         I’m a full-stack developer and master’s student in Management
