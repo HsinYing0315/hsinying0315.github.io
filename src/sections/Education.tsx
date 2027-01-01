@@ -6,14 +6,20 @@ export default function Education() {
         <p className="role">
           Master’s Program in Management Information Systems
         </p>
-        <p className="date">
-          September 2025–Present (expected graduation in June 2027)
-        </p>
+        <p className="date">September 2025–June 2027 (expected)</p>
         <p className="details">
-          HAI Lab, advised by Prof. Shih-Yi Chien
+          HAI Lab · Advised by Prof. Shih-Yi Chien
           <br />
-          Fall 2025 GPA 4.16/4.30
+          GPA 4.17/4.30 (through Spring 2026)
         </p>
+        <h4>Selected courses</h4>
+        <ul>
+          <li>Research Methods</li>
+          <li>
+            Seminar on Human-Robot Interaction and Human-AI Interaction:
+            Theories and Research
+          </li>
+        </ul>
       </article>
       <article className="entry">
         <h3>National Chengchi University</h3>
@@ -26,6 +32,12 @@ export default function Education() {
           <br />
           GPA 3.82/4.30
         </p>
+        <h4>Selected courses</h4>
+        <ul>
+          <li>User Experience Design</li>
+          <li>Virtual Reality Haptic Interactions</li>
+          <li>Statistics I &amp; II</li>
+        </ul>
       </article>
     </div>
   );

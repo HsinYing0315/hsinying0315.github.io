@@ -2,57 +2,43 @@ export default function Experience() {
   return (
     <div>
       <article className="entry">
-        <h3>
-          <abbr title="Taiwan Semiconductor Manufacturing Company">TSMC</abbr>
-        </h3>
+        <h3>Taiwan Semiconductor Manufacturing Company (TSMC)</h3>
         <p className="role">IT Intern in BSID SCPM</p>
         <p className="date">July–August 2026</p>
         <ul>
           <li>
-            Launched a conversational search tool with two other interns. It let
-            North American users ask about revenue and earnings calls without
-            searching multiple websites.
+            Co-developed an AI chatbot for users in North America. It combined
+            knowledge graph retrieval with vector search to answer questions
+            about company revenue and earnings calls.
           </li>
           <li>
-            Built a Next.js interface that let users trace each answer to its
-            sources. I deployed it on Kubernetes and checked answers against
-            financial records during live testing.
+            Built a React.js interface that showed retrieval progress and the
+            sources behind each answer. Deployed it on Kubernetes and validated
+            responses against financial records during live testing.
           </li>
           <li>
-            Designed a Neo4j knowledge graph for a search system that combined
-            graph and vector retrieval. I used Python and Apache Airflow to
-            schedule updates from MariaDB.
+            Built the Neo4j knowledge graph and automated updates with Python
+            and Apache Airflow.
           </li>
         </ul>
-        <p className="tech">
-          Next.js, Kubernetes, Neo4j, MariaDB, Python, Apache Airflow
-        </p>
       </article>
       <article className="entry">
         <h3>Delta Electronics</h3>
-        <p className="role">Software Engineering Intern, IT Department</p>
+        <p className="role">
+          Software Engineering Intern · Information Technology (IT)
+        </p>
         <p className="date">July 2023–June 2024</p>
         <ul>
           <li>
-            Worked in a two-person team to build the Vue 3 interface for an
-            internal quality management system. I turned wireframes into
-            reusable reporting and auditing components with the Composition API.
+            Built the Vue 3 front end for a quality management system as part of
+            a two-person team. The system supported issue reporting and audits
+            across departments.
           </li>
           <li>
-            Built a side-by-side form comparison that highlighted changed fields
-            for quality reviewers. I also implemented Excel exports in Java.
-          </li>
-          <li>
-            Developed Java services and REST APIs. I worked with users across
-            departments to clarify requirements, validate features, and
-            troubleshoot issues.
-          </li>
-          <li>
-            Documented requirements in Jira and reviewed code in GitLab as part
-            of the team’s agile development process.
+            Translated wireframes into reusable components and refined the
+            interface based on feedback from internal users.
           </li>
         </ul>
-        <p className="tech">Java, Vue 3, Jira, GitLab</p>
       </article>
     </div>
   );

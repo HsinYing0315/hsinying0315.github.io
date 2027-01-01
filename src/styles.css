@@ -94,9 +94,6 @@ h1 {
   letter-spacing: -0.055em;
   margin: 0 0 34px;
 }
-h1 span {
-  display: inline-block;
-}
 .lead {
   font-size: 20px;
   line-height: 1.75;
@@ -289,9 +286,6 @@ footer {
   }
 }
 
-#experience abbr {
-  text-decoration: none;
-}
 #projects .project-tags {
   font-size: 0.875rem;
   display: flex;
@@ -358,7 +352,7 @@ header a:hover:not([aria-current]) {
     content: none;
   }
 }
-#projects h4 {
+.entry h4 {
   font-size: 1rem;
   margin: 1.5rem 0 0.4rem;
   line-height: 1.5;
@@ -426,6 +420,7 @@ main a:focus-visible {
 #education .details {
   margin: 0;
 }
+#education ul,
 #projects .awards {
   margin: 0.35rem 0 0.75rem;
 }

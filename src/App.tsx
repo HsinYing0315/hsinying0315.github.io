@@ -4,18 +4,18 @@ import { sections } from "./sections";
 function Hero() {
   return (
     <div className="hero">
-      <p className="hello">Hsin-Ying Wu / Melody</p>
+      <p className="hello">Hsin-Ying Wu</p>
       <h1>
-        Building <span>useful systems.</span>
+        Human–AI interaction
         <br />
-        Exploring <span>human–AI interaction.</span>
+        in mixed reality
       </h1>
       <p className="lead">
-        I’m a full-stack developer and master’s student in Management
-        Information Systems at National Chengchi University. I build campus
-        tools and mixed reality museum guides.
+        I’m a master’s student in Management Information Systems at National
+        Chengchi University (NCCU). My research at the HAI Lab focuses on social
+        computing and AI-mediated communication.
       </p>
-      <p className="location">Based in Taipei, Taiwan.</p>
+      <p className="location">Taipei, Taiwan</p>
     </div>
   );
 }
