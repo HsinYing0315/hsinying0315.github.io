@@ -32,7 +32,7 @@ export default function Projects() {
           ]}
         >
           A visitor’s view of the AI assistant and the virtual guide Yue Fei.{" "}
-          <a href="https://youtu.be/GSN_q7TDKRA">
+          <a className="accent-link" href="https://youtu.be/GSN_q7TDKRA">
             Watch the museum guide demo
           </a>
         </ProjectGallery>
@@ -73,6 +73,7 @@ export default function Projects() {
         </p>
         <h4>
           <a
+            className="accent-link"
             href="https://opennccu.com/eventmap/campusmap"
             target="_blank"
             rel="noopener noreferrer"

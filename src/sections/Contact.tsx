@@ -3,7 +3,9 @@ export default function Contact() {
     <div>
       <p className="contact-heading">Get in touch</p>
       <div className="contact-links">
-        <a href="mailto:wusinging0315@gmail.com">wusinging0315@gmail.com</a>
+        <a className="accent-link" href="mailto:wusinging0315@gmail.com">
+          wusinging0315@gmail.com
+        </a>
         <a href="https://www.linkedin.com/in/hsinying0315/">LinkedIn</a>
         <a
           href="https://github.com/HsinYing0315"

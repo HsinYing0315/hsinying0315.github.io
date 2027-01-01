@@ -35,6 +35,7 @@ export default function CourseProjects() {
         >
           Two renders of the penguin from our{" "}
           <a
+            className="accent-link"
             href="https://github.com/HsinYing0315/HuggingScene"
           >
             Unity prototype
