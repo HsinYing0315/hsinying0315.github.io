@@ -341,10 +341,11 @@ header a:hover:not([aria-current]) {
   margin-right: 0.65rem;
   color: var(--muted);
 }
-.course-project {
-  container: course / inline-size;
+#persuasive-2026,
+#projects .entry {
+  container: project / inline-size;
 }
-@container course (max-width: 25rem) {
+@container project (max-width: 25rem) {
   .project-tags {
     flex-direction: column;
   }
@@ -371,6 +372,151 @@ header a:hover:not([aria-current]) {
 #projects .entry + .entry {
   margin-top: 2.5rem;
   padding-top: 2.5rem;
+}
+.project-gallery {
+  font-size: 0.875rem;
+  margin: 1.5rem 0;
+}
+.project-gallery button {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.gallery-shots {
+  display: grid;
+  gap: 1rem;
+}
+.gallery-shots button {
+  min-width: 0;
+  text-align: left;
+  color: var(--muted);
+  cursor: zoom-in;
+}
+.gallery-shots button:focus-visible {
+  outline-offset: -2px;
+}
+.photo-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.project-gallery figcaption {
+  margin-top: 0.65rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+  color: var(--muted);
+}
+.project-image {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.project-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.gallery-shots button:hover .project-image {
+  outline: 1px solid var(--muted);
+  outline-offset: -1px;
+}
+.annotation {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(255 117 97 / 82%);
+  mask-mode: luminance;
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+}
+@container project (max-width: 30rem) {
+  .photo-pair {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+.photo-trio {
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 2rem) / 3);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+.photo-trio button {
+  scroll-snap-align: start;
+  padding-bottom: 0.35rem;
+}
+.photo-trio .project-image {
+  margin-bottom: 0.65rem;
+}
+@container project (max-width: 34rem) {
+  .photo-trio {
+    grid-auto-columns: min(74%, 14rem);
+  }
+}
+.gallery-shots button:has(.video-badge) {
+  cursor: pointer;
+}
+.video-preview {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+.video-badge {
+  position: absolute;
+  bottom: 0.7rem;
+  left: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: 2rem;
+  background: rgb(20 20 20 / 82%);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+.gallery-shots button:is(:hover, :focus-visible) .video-badge {
+  background: var(--accent);
+}
+.project-viewer form,
+.project-viewer button {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.project-viewer button {
+  line-height: 44px;
+  flex-shrink: 0;
+}
+.project-viewer {
+  max-height: 96dvh;
+  padding: 0;
+  border: none;
+  color: white;
+  background: transparent;
+}
+.project-viewer::backdrop {
+  background: rgb(0 0 0 / 80%);
+}
+html:has(.project-viewer[open]) {
+  overflow: hidden;
+}
+.project-viewer form {
+  justify-content: space-between;
+}
+.project-viewer button span {
+  font-size: 1.5rem;
+}
+.project-viewer video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
 @media (max-width: 760px) {
   #experience h2,
@@ -409,6 +555,21 @@ main a:focus-visible {
 #publications .doi {
   font-size: 0.875rem;
   overflow-wrap: anywhere;
+}
+/* Frame the presenter and each poster in the thumbnails only. */
+#persuasive-2026 .gallery-shots .project-image {
+  aspect-ratio: 6 / 5;
+}
+#persuasive-2026 .gallery-shots img {
+  position: absolute;
+  width: 162%;
+  left: -37%;
+  top: -9%;
+}
+#persuasive-2026 .gallery-shots button:last-child img {
+  width: 250%;
+  left: -80%;
+  top: -49%;
 }
 #education .role,
 #leadership .role {
