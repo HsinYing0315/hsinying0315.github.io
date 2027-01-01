@@ -2,20 +2,22 @@ export default function About() {
   return (
     <div>
       <p className="about-copy">
-        I study how having a companion changes the way people interact with AI.
-        In mixed reality museums, I’m interested in how an AI guide’s
-        personality affects what visitors look at and whether they feel the
-        guide is there with them.
+        I study how people explore museums together with an AI guide. In a{" "}
+        <a href="#research">study with 14 pairs of visitors</a>, I examined how
+        the guide’s personality and the visitors’ familiarity with each other
+        shaped what they looked at and discussed.
       </p>
       <p>
-        I use eye tracking, interaction logs, and surveys to explore these
-        questions. I build conversational guides with large language models and
-        retrieval-augmented generation.
+        I built the back end for a voice-based{" "}
+        <a href="#museum-guide">museum guide</a> on Microsoft HoloLens 2 as my
+        undergraduate capstone. I later synchronized visitors’ actions across
+        two headsets so they could explore together and receive the same
+        responses from the guide.
       </p>
       <p>
-        I also build web applications with Vue and React and back-end services
-        with Java and Python. My work spans requirements analysis, system
-        architecture, API and database design, and deployment.
+        My <a href="#experience">industry experience</a> includes developing a
+        financial chatbot at TSMC and building a quality management interface at
+        Delta Electronics.
       </p>
     </div>
   );

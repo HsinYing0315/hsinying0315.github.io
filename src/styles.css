@@ -229,6 +229,10 @@ footer {
   }
 }
 @media (max-width: 560px) {
+  #museum-guide,
+  #embracehand {
+    scroll-margin-top: 3rem;
+  }
   .wrap {
     padding: 0 24px;
   }

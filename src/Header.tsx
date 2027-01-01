@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from "react";
-import { sections, type SectionId } from "./sections";
+import { navigation, type NavId } from "./sections";
 
 function useActiveSection() {
-  const [active, setActive] = useState<SectionId | null>(null);
+  const [active, setActive] = useState<NavId | null>(null);
 
   useEffect(() => {
-    const anchors = sections.map(({ id }) => ({
+    const anchors = navigation.map(({ id }) => ({
       id,
       element: document.getElementById(id)!,
     }));
@@ -30,7 +30,7 @@ function useActiveSection() {
 
       // Move the reading position toward the middle near the end of the page.
       const marker = Math.max(inset, root.clientHeight / 2 - remaining);
-      let current: SectionId = "about";
+      let current: NavId = "about";
       for (const { id, element } of anchors) {
         if (element.getBoundingClientRect().top > marker) break;
         current = id;
@@ -86,7 +86,7 @@ export default function Header() {
         Melody Wu
       </a>
       <nav ref={navRef} aria-label="Main navigation">
-        {sections.map(({ id, label }) => (
+        {navigation.map(({ id, label }) => (
           <a
             key={id}
             href={`#${id}`}

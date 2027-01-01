@@ -1,51 +1,45 @@
 import About from "./About";
-import Experience from "./Experience";
-import Publications from "./Publications";
-import Projects from "./Projects";
-import Leadership from "./Leadership";
 import Education from "./Education";
+import Research from "./Research";
+import Publications from "./Publications";
+import Experience from "./Experience";
+import Leadership from "./Leadership";
+import Projects from "./Projects";
 import Skills from "./Skills";
 import Contact from "./Contact";
 
+// Sections without a label stay under the preceding navigation link.
 export const sections = [
   { id: "about", label: "About", title: "About", Content: About },
+  { id: "education", title: "Education", Content: Education },
   {
-    id: "experience",
-    label: "Work",
-    title: "Work Experience",
-    Content: Experience,
+    id: "research",
+    label: "Research",
+    title: "Research Experience",
+    Content: Research,
   },
   {
     id: "publications",
     label: "Publications",
-    title: "Publications",
+    title: "Publications & Presentations",
     Content: Publications,
   },
   {
+    id: "experience",
+    label: "Experience",
+    title: "Industry Experience",
+    Content: Experience,
+  },
+  { id: "leadership", title: "Campus Leadership", Content: Leadership },
+  {
     id: "projects",
     label: "Projects",
-    title: "What I’ve Built",
+    title: "Selected Projects",
     Content: Projects,
   },
-  {
-    id: "leadership",
-    label: "Leadership",
-    title: "Leadership & Mentoring",
-    Content: Leadership,
-  },
-  {
-    id: "education",
-    label: "Education",
-    title: "Education",
-    Content: Education,
-  },
-  {
-    id: "skills",
-    label: "Skills",
-    title: "Skills & credentials",
-    Content: Skills,
-  },
+  { id: "skills", title: "Skills & Training", Content: Skills },
   { id: "contact", label: "Contact", title: "Contact", Content: Contact },
 ] as const;
 
-export type SectionId = (typeof sections)[number]["id"];
+export const navigation = sections.filter((section) => "label" in section);
+export type NavId = (typeof navigation)[number]["id"];
