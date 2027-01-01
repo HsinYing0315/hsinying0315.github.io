@@ -1,6 +1,61 @@
+import ProjectGallery from "./ProjectGallery";
+
 export default function Projects() {
   return (
     <div>
+      <article className="entry" id="museum-guide">
+        <h3>Mixed Reality Museum Guide</h3>
+        <p className="project-tags">
+          <span>Capstone project</span>
+          <span>National Chengchi University</span>
+        </p>
+        <p className="date">September 2023–December 2024</p>
+        <p>
+          For a voice-based AI museum guide on Microsoft HoloLens 2, I built the
+          back end with FastAPI and PostgreSQL and packaged it with Docker.
+        </p>
+        <ProjectGallery
+          width={880}
+          height={452}
+          images={[
+            {
+              src: "projects/guide-assistant.jpg",
+              title: "Selecting the AI assistant",
+              alt: "A visitor reaches toward the AI assistant above a virtual exhibit in HoloLens 2.",
+            },
+            {
+              src: "projects/guide-yue-fei.jpg",
+              title: "Meeting Yue Fei",
+              alt: "The virtual guide Yue Fei appears in armor in the room in front of the visitor.",
+            },
+          ]}
+        >
+          A visitor’s view of the AI assistant and the virtual guide Yue Fei.{" "}
+          <a href="https://youtu.be/GSN_q7TDKRA">
+            Watch the museum guide demo
+          </a>
+        </ProjectGallery>
+        <p>
+          The prototype became the foundation for{" "}
+          <a href="#research">studies of AI guide personality</a> during both
+          individual and collaborative museum visits.
+        </p>
+        <p>
+          I co-authored a successful proposal for the National Science and
+          Technology Council’s Research Grant for Undergraduate Students.
+        </p>
+        <h4>2024 team awards</h4>
+        <ul className="awards">
+          <li>
+            Special Award for Innovative Applications of Digital Technology,
+            NIICC
+          </li>
+          <li>
+            Honorable Mention in AI Education, International ICT Innovative
+            Services Awards (InnoServe)
+          </li>
+        </ul>
+      </article>
       <article className="entry" id="opennccu">
         <h3>OpenNCCU</h3>
         <p className="project-tags">
@@ -41,99 +96,6 @@ export default function Projects() {
         <p className="tech">
           Nuxt 3, Tailwind CSS, Firebase, SVG, Google Apps Script, Google
           Sheets, Server-Sent Events
-        </p>
-      </article>
-      <article className="entry" id="museum-guide">
-        <h3>Mixed Reality Museum Guide</h3>
-        <p className="project-tags">
-          <span>Capstone project</span>
-          <span>Conversational AI</span>
-        </p>
-        <p className="date">July 2023–December 2024</p>
-        <p>
-          I built a museum guide that answers visitors’ questions by retrieving
-          relevant information from a knowledge base. I used LlamaIndex and
-          Weaviate for retrieval and designed the system architecture and
-          visitor interactions.
-        </p>
-        <p>
-          I built REST APIs with FastAPI to connect the interface to the AI
-          services, designed the PostgreSQL schema, and managed data access
-          through an ORM. I packaged and deployed the services with Docker.
-        </p>
-        <h4>2024 team awards</h4>
-        <ul className="awards">
-          <li>
-            Special Award for Innovative Applications of Digital Technology,
-            NIICC
-          </li>
-          <li>
-            Honorable Mention in AI Education, International ICT Innovative
-            Services Awards (InnoServe)
-          </li>
-        </ul>
-        <p>
-          <a href="https://youtu.be/GSN_q7TDKRA">Watch the museum guide demo</a>
-        </p>
-        <p className="tech">
-          RAG, LlamaIndex, Weaviate, FastAPI, PostgreSQL, Docker
-        </p>
-      </article>
-      <article className="entry course-project" id="embracehand">
-        <h3>EmbraceHand</h3>
-        <p className="project-tags">
-          <span>Course project</span>
-          <span>Virtual Reality Haptic Interactions</span>
-        </p>
-        <p>
-          I worked with two teammates to build a wearable prototype for virtual
-          hugs. In our demo, when you pat or stroke a virtual penguin’s back, a
-          padded robotic palm mirrors the gesture on yours.
-        </p>
-        <p>
-          We tracked hand movements and wrist rotation to tell pats and strokes
-          apart. A servo motor lifts and lowers the palm for a pat, while a DC
-          motor slides it along a flexible track for a stroke.
-        </p>
-        <p>
-          In testing, the system sometimes confused quick gestures. Limited
-          motor torque and an unstable track also made it difficult to control
-          how much pressure the wearer felt.
-        </p>
-        <p className="tech">
-          Unity, Meta Quest 2, Meta Interaction SDK, hand tracking, wearable
-          haptics
-        </p>
-      </article>
-      <article className="entry course-project" id="side-projects">
-        <h3>Underwater Fish Segmentation with Lightweight Adapters</h3>
-        <p className="project-tags">
-          <span>Course project</span>
-          <span>Advanced Innovative Information Technology</span>
-        </p>
-        <p>
-          I trained a vision transformer to outline fish in underwater images.
-          On 186 DeepFish test images, my model achieved 77.09% intersection
-          over union (IoU) and 84.71% recall. It improved IoU by 5.42 percentage
-          points over fine-tuning the final transformer block while using 97.2%
-          fewer trainable parameters.
-        </p>
-        <p>
-          I froze the DINO ViT-S/8 encoder and trained only a residual adapter
-          and segmentation head, totaling 49,985 parameters. The adapter reduced
-          each 384-dimensional feature vector to 64 dimensions before projecting
-          it back to 384.
-        </p>
-        <p>
-          I used the official FishSeg split, with 310 images for training, 124
-          for validation, and 186 for testing. I preserved image aspect ratios
-          and excluded padding from the loss and evaluation metrics. I compared
-          the adapter with a frozen encoder and trained head, final-block
-          fine-tuning, and a U-Net with a pretrained ResNet-18 encoder.
-        </p>
-        <p className="tech">
-          Computer vision, semantic segmentation, DINO ViT-S/8, residual
-          adapters, DeepFish
         </p>
       </article>
     </div>

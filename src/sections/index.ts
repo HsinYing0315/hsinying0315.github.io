@@ -5,6 +5,7 @@ import Publications from "./Publications";
 import Experience from "./Experience";
 import Leadership from "./Leadership";
 import Projects from "./Projects";
+import CourseProjects from "./CourseProjects";
 import Skills from "./Skills";
 import Contact from "./Contact";
 
@@ -36,6 +37,11 @@ export const sections = [
     label: "Projects",
     title: "Selected Projects",
     Content: Projects,
+  },
+  {
+    id: "coursework",
+    title: "Course Projects",
+    Content: CourseProjects,
   },
   { id: "skills", title: "Skills & Training", Content: Skills },
   { id: "contact", label: "Contact", title: "Contact", Content: Contact },

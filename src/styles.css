@@ -290,7 +290,7 @@ footer {
   }
 }
 
-#projects .project-tags {
+.project-tags {
   font-size: 0.875rem;
   display: flex;
   flex-wrap: wrap;
@@ -346,7 +346,8 @@ header a:hover:not([aria-current]) {
   color: var(--muted);
 }
 #persuasive-2026,
-#projects .entry {
+#projects .entry,
+#coursework .entry {
   container: project / inline-size;
 }
 @container project (max-width: 25rem) {
@@ -373,7 +374,8 @@ header a:hover:not([aria-current]) {
 .entry > :last-child {
   margin-bottom: 0;
 }
-#projects .entry + .entry {
+#projects .entry + .entry,
+#coursework .entry + .entry {
   margin-top: 2.5rem;
   padding-top: 2.5rem;
 }
