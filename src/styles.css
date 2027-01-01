@@ -442,6 +442,31 @@ header a:hover:not([aria-current]) {
     gap: 0.75rem;
   }
 }
+.map-usage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 2rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.map-usage strong {
+  margin-right: 0.15rem;
+  font:
+    500 1.75rem/1.2 "Space Grotesk",
+    Arial,
+    sans-serif;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+.map-usage small {
+  font-size: inherit;
+  text-wrap: pretty;
+}
+.map-usage time {
+  white-space: nowrap;
+}
 .photo-trio {
   grid-auto-flow: column;
   grid-auto-columns: calc((100% - 2rem) / 3);
@@ -455,6 +480,9 @@ header a:hover:not([aria-current]) {
 }
 .photo-trio .project-image {
   margin-bottom: 0.65rem;
+}
+#opennccu .photo-trio .project-image {
+  border: 1px solid var(--line);
 }
 @container project (max-width: 34rem) {
   .photo-trio {

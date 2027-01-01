@@ -1,3 +1,4 @@
+import CampusMapMedia from "./CampusMapMedia";
 import ProjectGallery from "./ProjectGallery";
 
 export default function Projects() {
@@ -59,43 +60,47 @@ export default function Projects() {
       <article className="entry" id="opennccu">
         <h3>OpenNCCU</h3>
         <p className="project-tags">
-          <span>Campus platform</span>
-          <span>Full-stack development</span>
+          <span>Campus project</span>
+          <span>Student platform</span>
         </p>
         <p className="project-byline">
-          Full-Stack Developer{" "}
-          <span className="date">October 2022–December 2026</span>
+          Developer <span className="date">October 2022–December 2026</span>
         </p>
         <p>
-          OpenNCCU is a student-run platform that served over 2,000 users during
-          course registration. I worked on a team of more than 20 people,
-          collaborating with university offices, the student association, and
-          the career center. I trained new developers, assigned tasks, and
-          reviewed their code.
+          The OpenNCCU platform served over 2,000 users during course
+          registration. I mentored new developers through onboarding, task
+          assignments, and code reviews.
         </p>
-        <h4>Interactive Event Map</h4>
+        <h4>
+          <a
+            href="https://opennccu.com/eventmap/campusmap"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Interactive campus map <span aria-hidden="true">↗</span>
+          </a>
+        </h4>
         <p>
-          I built an SVG map of more than 20 market stalls with pinch-to-zoom
-          controls. Visitors could select a stall to see its location and
-          status. I linked each stall to its vendor record in Google Sheets
-          using Google Apps Script. Caching cut load time from 7 seconds to 1
-          second.
+          I built an SVG map for campus events and later added GPS positioning
+          so students could find their location on campus year-round.
         </p>
+        <p className="map-usage">
+          <span>
+            <strong>3,130</strong> users
+          </span>
+          <span>
+            <strong>7,862</strong> views
+          </span>
+          <small>
+            Google Analytics 4 · <time dateTime="2026-08-02">Aug 2</time> –{" "}
+            <time dateTime="2026-12-26">Dec 26, 2026</time>
+          </small>
+        </p>
+        <CampusMapMedia />
+        <h4>Career fair stamp card</h4>
         <p>
-          I later extended the event map into a year-round campus map with GPS
-          positioning.
-        </p>
-        <h4>2025 Career Month Stamp Card</h4>
-        <p>
-          I built the student interface for a digital stamp card that replaced
-          paper cards at the campus career fair. When staff scanned a student’s
-          QR code, Server-Sent Events updated the student’s progress in real
-          time. I also built the forms and raffle ticket system with the
-          university career center.
-        </p>
-        <p className="tech">
-          Nuxt 3, Tailwind CSS, Firebase, SVG, Google Apps Script, Google
-          Sheets, Server-Sent Events
+          I developed a digital stamp card interface for NCCU’s Career Center to
+          track student participation and satisfaction at the career fair.
         </p>
       </article>
     </div>
